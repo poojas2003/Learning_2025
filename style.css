@@ -1,0 +1,28 @@
+/* auto will apply height and width to the full screen   */
+/* fit-content will apply height and width to the content only  */
+/* max-content will apply to max content */
+/* border-box will include border and padding and not include margin in height and width  */
+/* content-box will not include border and padding and margin in height and width  */
+/* Specificity id,class,element,tag,universal selectors */
+.box{
+    /* border:1px solid black; */
+    background-color: aqua;
+    height:500px;
+    width:500px;
+}
+/* by default it will include padding and border */
+ .box1{
+    box-sizing:border-box;
+     width: 200px;
+  padding: 20px;
+  border: 2px solid black;
+}
+/* until we specify they will not work it will not include border margin padding  */
+.box2{
+    box-sizing: content-box;
+    width:200px;
+    padding:20px;
+    border:1px solid black;
+    margin:20px;
+
+} 
