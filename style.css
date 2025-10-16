@@ -18,11 +18,27 @@
   border: 2px solid black;
 }
 /* until we specify they will not work it will not include border margin padding  */
+
+/* width:200 but max-width limits it to 150 */
+width: 200px;
+max-width: 150px; /* used width = 150px */
+
+/* conflicting min>max -> min wins */
+min-width: 160px;
+max-width: 150px; /* used width = 160px (UA treats max as 160) */ */
 .box2{
     box-sizing: content-box;
-    width:200px;
+    
     padding:20px;
     border:1px solid black;
     margin:20px;
+    width: 200px;
+max-width: 150px; /* used width = 150px */
+
 
 } 
+ /* width:100 but min-width forces it up to 150 */
+.box3{
+   width: 100px;
+   min-width: 150px; /* used width = 150px */
+}
